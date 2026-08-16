@@ -1,0 +1,17 @@
+{
+  "number": 451,
+  "name": "flood-shelter-monitor",
+  "title": "Flood Shelter Monitor",
+  "niche": "shelter capacity and supplies planning",
+  "target_user": "community volunteers",
+  "primary_skill": "Python scenario analysis",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "monitor a stream of records and surface threshold changes for shelter capacity and supplies planning.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain flood-shelter addresses shelter capacity and supplies planning; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 46,
+  "workflow_index": 1
+}
